@@ -136,6 +136,8 @@ An agentic exam-integrity system designed for India.
 
 </td> </tr> </table>
 
+<div align="center"> <img width="480" src="https://media.giphy.com/media/i8gw9xn8vK3zG/giphy.gif" alt="Spider-Verse swing" /> </div>
+
 ---
 
 ## 🎒 THE WEB-SHOOTERS

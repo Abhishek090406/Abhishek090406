@@ -136,7 +136,7 @@ An agentic exam-integrity system designed for India.
 
 </td> </tr> </table>
 
-<div align="center"> <img width="480" src="https://media.giphy.com/media/i8gw9xn8vK3zG/giphy.gif" alt="Spider-Verse swing" /> </div>
+<div align="center"> <img width="480" src="./spiderman-spider-man.gif" alt="Spider-Man swinging" /> </div>
 
 ---
 
@@ -209,7 +209,7 @@ An agentic exam-integrity system designed for India.
 
 <div align="center">
 
-<img width="300" src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" alt="Spider-Man pointing" />
+<img width="360" src="./no-way-home-spider-man-no-way-home.gif" alt="Spider-Man gliding" />
 
 ### 🕷️ `WITH GREAT AI COMES GREAT RESPONSIBILITY`
 

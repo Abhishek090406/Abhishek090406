@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e1a,35:0d47a1,70:b11313,100:e23636&height=240&section=header&text=ABHISHEK%20S&fontSize=70&fontColor=ffffff&fontAlignY=38&stroke=090e1a&strokeWidth=2&desc=%F0%9F%95%B8%EF%B8%8F%20SPIDEY%20BUILDS.%20SPIDEY%20SWINGS.%20SPIDEY%20SHIPS.%20%F0%9F%95%B8%EF%B8%8F&descAlignY=62&descSize=18&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S - Spider-Man Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e1a,40:0d47a1,75:b11313,100:e23636&height=260&section=header&text=ABHISHEK%20S&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=AI%20SYSTEMS%20%C2%B7%20COMPUTER%20VISION%20%C2%B7%20HACKATHON%20BUILDER&descAlignY=60&descSize=18&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.BOOT%3A+AI+%2F+ML+ENGINEER+ONLINE;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.ONLINE%3A+AI+%2F+ML+ENGINEER;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Abhishek090406&label=WEB%20WATCHERS&color=e23636&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Abhishek090406?label=ALLIES&style=for-the-badge&color=0d47a1&logo=github&logoColor=ffffff" alt="Followers" /> <img src="https://img.shields.io/badge/Chennai-India-0d47a1?style=for-the-badge&logo=googlemaps&logoColor=e23636" alt="Chennai, India" /> <img src="https://img.shields.io/badge/2x-SIH_Internal_Winner-e23636?style=for-the-badge&logo=trophy&logoColor=white" alt="2x SIH Internal Winner" />
+<img src="https://komarev.com/ghpvc/?username=Abhishek090406&label=VISITORS&color=e23636&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Abhishek090406?label=FOLLOWERS&style=for-the-badge&color=0d47a1&logo=github&logoColor=white" alt="Followers" /> <img src="https://img.shields.io/badge/Chennai-India-0d47a1?style=for-the-badge&logo=googlemaps&logoColor=e23636" alt="Chennai, India" /> <img src="https://img.shields.io/badge/2x-SIH_Internal_Winner-e23636?style=for-the-badge&logo=trophy&logoColor=white" alt="2x SIH Internal Winner" />
 
 </div>
 
@@ -14,11 +14,11 @@
 
 <table> <tr> <td width="38%" align="center" valign="top">
 
-<img width="100%" src="https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif" alt="Spider-Man swinging" />
+<img width="100%" src="https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif" alt="Spider-Man" />
 
 ### 🕷️ `SPIDER-SENSE: TINGLING`
 
-*The suit is red and blue.*<br/> *The code is sharp and true.*<br/> *The build never sleeps.*
+*The suit is red and blue.*<br/> *The stack is sharp and true.*<br/> *The build never sleeps.*
 
 </td> <td width="62%" valign="top">
 
@@ -26,46 +26,45 @@
 
 ```python
 class Abhishek:
-    title        = "AI & ML Engineering Student"
-    role         = "AI Intern @ Advantix AGI LLP"
-    college      = "Rajalakshmi Engineering College"
-    degree       = "B.Tech AI & ML (2024–2028)"
-    base         = "Chennai, India 🇮🇳"
-    roles        = ["PR Lead @ Phoenix REC", "Event Lead @ Film Club",
-                    "AI Lead @ IEEE CIS"]
-    speaks       = ["English", "Tamil", "Hindi", "Marathi", "Kannada", "Telugu"]
-    weapons      = ["Python", "OpenCV", "React", "TypeScript",
-                    "Node.js", "Docker", "Arduino", "AI Agents"]
-    mission      = "With great AI comes great responsibility"
+    codename = "Spider-Man (Earth-600001)"
+    title    = "AI & ML Engineering Student"
+    role     = "AI Intern @ Advantix AGI LLP"
+    college  = "Rajalakshmi Engineering College"
+    degree   = "B.Tech AI & ML (2024-2028)"
+    base     = "Chennai, India"
+    roles    = ["PR Lead @ Phoenix REC", "Event Lead @ Film Club",
+                "AI Lead @ IEEE CIS"]
+    speaks   = ["English", "Tamil", "Hindi", "Marathi", "Kannada", "Telugu"]
+    mission  = "Build useful AI that solves real problems"
 ```
 
-> **AI & ML engineering student and AI Intern at Advantix AGI LLP**, building AI, full-stack, and IoT systems across hackathons — and leading teams and events just as hard as shipping code.
-
-🕸️ **Currently:** Engineering **AI & Agentic systems** at **Advantix AGI LLP** while leading PR, events, and AI initiatives at Rajalakshmi Engineering College.
+I build AI, full-stack and IoT projects, mostly at hackathons, and I enjoy leading teams and events as much as writing code.
 
 </td> </tr> </table>
 
-<div align="center"> <img width="100%" src="https://media.giphy.com/media/3o7abz4x186sK36z96/giphy.gif" alt="Spider-Verse city swing banner" height="180" style="object-fit: cover; border-radius: 10px;" /> </div>
-
 ---
 
-## 🕸️ PETER'S LAB — Featured Web Builds
+## 🕸️ PETER'S LAB — Featured Builds
 
 <table> <tr> <td width="50%" valign="top">
 
-### 💧 AquaMetrix — IoT Metal Pollution Detector
+### 💧 AquaMetrix
 
-🏆 **SIH Internal Hackathon Winner**
+**Heavy-metal pollution detector**
 
-IoT sensors feeding Python ML models that predict heavy-metal contamination levels.
+🏆 SIH Internal Hackathon Winner
+
+IoT sensors feeding Python ML models that predict contamination levels.
 
 `IoT` `Python` `Machine Learning`
 
 </td> <td width="50%" valign="top">
 
-### 🎯 [SkillHire AI](https://github.com/Abhishek090406/skillhire) — Proof-Based Hiring
+### 🎯 [SkillHire AI](https://github.com/Abhishek090406/skillhire)
 
-🏆 **National-level hackathon, Saveetha Engineering College**
+**Proof-based hiring platform**
+
+🏆 National-level hackathon, Saveetha Engineering College
 
 Students prove skills through real work, and recruiters review the evidence.
 
@@ -73,19 +72,23 @@ Students prove skills through real work, and recruiters review the evidence.
 
 </td> </tr> <tr> <td width="50%" valign="top">
 
-### 🌱 [CropXense](https://github.com/Abhishek090406/CropXense) — Crop-Health Intelligence
+### 🌱 [CropXense](https://github.com/Abhishek090406/CropXense)
 
-🏆 **SIH Internal Hackathon Winner**
+**Crop-health intelligence**
 
-AI leaf checks, Arduino field sensors, offline sync, and voice reports in four languages.
+🏆 SIH Internal Hackathon Winner
+
+AI leaf checks, Arduino field sensors, offline sync and voice reports in four languages.
 
 `TypeScript` `Gemini` `Arduino`
 
 </td> <td width="50%" valign="top">
 
-### 🧠 [LumaPath AI](https://github.com/Abhishek090406/LumaPath) — Communication Screening
+### 🧠 [LumaPath AI](https://github.com/Abhishek090406/LumaPath)
 
-🥇 **1st Prize, NIPMEDS Hackathon**
+**Communication screening aid**
+
+🥇 1st Prize, NIPMEDS Hackathon
 
 Guided home activities that turn recordings into behavioural insights for early intervention.
 
@@ -93,15 +96,19 @@ Guided home activities that turn recordings into behavioural insights for early 
 
 </td> </tr> <tr> <td width="50%" valign="top">
 
-### ⚓ [SealShip](https://github.com/Abhishek090406/Sealship) — Secure Container Delivery
+### ⚓ [SealShip](https://github.com/Abhishek090406/Sealship)
 
-Scans and signs images, blocks untrusted ones, and rolls back on runtime drift.
+**Secure container delivery**
+
+Scans and signs images, blocks untrusted ones and rolls back on runtime drift.
 
 `Kubernetes` `Docker` `DevSecOps`
 
 </td> <td width="50%" valign="top">
 
-### 📡 [AetherHealth](https://github.com/Abhishek090406/CODESSEY-HACKATHON) — Connection Health SaaS
+### 📡 [AetherHealth](https://github.com/Abhishek090406/CODESSEY-HACKATHON)
+
+**Connection health SaaS**
 
 Multi-tenant telemetry reporting on Azure Container Apps.
 
@@ -111,13 +118,17 @@ Multi-tenant telemetry reporting on Azure Container Apps.
 
 ### 🩺 [Rural Healthcare Educator](https://github.com/Abhishek090406/AI-HEALTHCARE-CHATBOT)
 
-Multilingual health chatbot covering preventive care, symptoms, vaccination schedules, and government schemes.
+**Multilingual health chatbot**
+
+Preventive care, symptoms, vaccination schedules and government schemes.
 
 `Next.js` `Gemini` `NLP`
 
 </td> <td width="50%" valign="top">
 
-### 🛡️ Truth-Lens — Exam Integrity
+### 🛡️ Truth-Lens
+
+**Exam integrity**
 
 An agentic exam-integrity system designed for India.
 
@@ -125,15 +136,13 @@ An agentic exam-integrity system designed for India.
 
 </td> </tr> </table>
 
-<div align="center"> <img width="460" src="https://media.giphy.com/media/BWD3CtcudWL28/giphy.gif" alt="Spider-Man action" /> </div>
-
 ---
 
 ## 🎒 THE WEB-SHOOTERS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts,react,nodejs,mongodb,supabase,opencv,tensorflow,docker,kubernetes,azure,arduino,git,github&perline=9&theme=dark" alt="Tech arsenal" />
+<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts,react,nodejs,mongodb,supabase,opencv,tensorflow,docker,kubernetes,azure,arduino,git,github&perline=9&theme=dark" alt="Python, C, C++, Java, JavaScript, TypeScript, React, Node.js, MongoDB, Supabase, OpenCV, TensorFlow, Docker, Kubernetes, Azure, Arduino, Git, GitHub" />
 
 <br/><br/>
 
@@ -148,31 +157,27 @@ An agentic exam-integrity system designed for India.
 
 ---
 
-<table> <tr> <td width="65%" valign="top">
+## 🏆 Achievements
 
-## 🏆 DAILY BUGLE HEADLINES
+* 🥇 **1st Prize**, NIPMEDS Hackathon with LumaPath AI
+* 🏆 **2x SIH Internal Hackathon Winner** with AquaMetrix and CropXense
+* 🏅 **National-level hackathon** at Saveetha Engineering College with SkillHire AI
 
-* 🥇 **1st Prize** — NIPMEDS Hackathon with **LumaPath AI**
-* 🏆 **2x SIH Internal Hackathon Winner** — **AquaMetrix** & **CropXense**
-* 🏅 **National-level hackathon** — Saveetha Engineering College with **SkillHire AI**
+## 💼 Experience
 
-## 💼 FIELD MISSIONS
+* **AI Intern**, Advantix AGI LLP (Dec 2026 - Present)
+* **Full Stack Development Intern**, VertexMind (Dec 2025): React, Node.js, MongoDB
+* **Intern**, Space Kidz India (Aug 2025): Young Scientist India event and satellite kit project
 
-* **AI Intern**, Advantix AGI LLP *(Dec 2026 – Present)*
-* **Full Stack Development Intern**, VertexMind *(Dec 2025)*: React, Node.js, MongoDB
-* **Intern**, Space Kidz India *(Aug 2025)*: Young Scientist India event and satellite kit project
+## 🎓 Education
 
-## 🎓 MIDTOWN TECH
-
-> **Rajalakshmi Engineering College** — B.Tech in Artificial Intelligence & Machine Learning · 2024 – 2028
+> **Rajalakshmi Engineering College** — B.Tech AI & ML (2024–2028)
 >
 > Leadership: **PR Lead @ Phoenix REC** · **Event Lead @ Film Club** · **AI Lead @ IEEE CIS**
 
-</td> <td width="35%" align="center" valign="middle"> <img width="100%" src="https://media.giphy.com/media/10KIsXhwdoerHW/giphy.gif" alt="With great power comes great responsibility" /> <br/> <sub><i>"With great power comes great responsibility."</i></sub> </td> </tr> </table>
-
 ---
 
-## 📊 SPIDER-STATS
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -194,7 +199,7 @@ An agentic exam-integrity system designed for India.
 
 ### 🕷️ SWINGING THROUGH MY CONTRIBUTIONS
 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake.svg" /> <img width="100%" alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" /> </picture>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" /> <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake.svg" /> </picture>
 
 </div>
 
@@ -202,12 +207,12 @@ An agentic exam-integrity system designed for India.
 
 <div align="center">
 
-<img width="320" src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" alt="Spider-Man pointing" />
+<img width="300" src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" alt="Spider-Man pointing" />
 
-### 🕷️ ANYONE CAN WEAR THE MASK. I SHIP THE CODE. 🕷️
+### 🕷️ `WITH GREAT AI COMES GREAT RESPONSIBILITY`
 
-*Open to AI/ML, full-stack, and hackathon collaborations.*
+*Always down to team up on AI/ML, full-stack, and hackathon builds.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e23636,35:b11313,70:0d47a1,100:090e1a&height=140&section=footer&reversal=true" alt="Spider-Man footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e23636,40:b11313,75:0d47a1,100:090e1a&height=140&section=footer&reversal=true" alt="Spider-Man footer" />
 
 </div>

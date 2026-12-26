@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:090e1a,40:0d47a1,75:b11313,100:e23636&height=260&section=header&text=ABHISHEK%20S&fontSize=74&fontColor=ffffff&fontAlignY=36&stroke=090e1a&strokeWidth=2&desc=%F0%9F%95%B8%EF%B8%8F%20SPIDEY%20BUILDS.%20SPIDEY%20SWINGS.%20SPIDEY%20SHIPS.%20%F0%9F%95%B8%EF%B8%8F&descAlignY=56&descSize=19&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S - Spider-Man theme" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090e1a,35:0d47a1,70:b11313,100:e23636&height=240&section=header&text=ABHISHEK%20S&fontSize=70&fontColor=ffffff&fontAlignY=38&stroke=090e1a&strokeWidth=2&desc=%F0%9F%95%B8%EF%B8%8F%20SPIDEY%20BUILDS.%20SPIDEY%20SWINGS.%20SPIDEY%20SHIPS.%20%F0%9F%95%B8%EF%B8%8F&descAlignY=62&descSize=18&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S - Spider-Man Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=25&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.BOOT%3A+AI+%2F+ML+ENGINEER+ONLINE;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.BOOT%3A+AI+%2F+ML+ENGINEER+ONLINE;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
 
 <br/>
 
@@ -44,6 +44,8 @@ class Abhishek:
 🕸️ **Currently:** Engineering **AI & Agentic systems** at **Advantix AGI LLP** while leading PR, events, and AI initiatives at Rajalakshmi Engineering College.
 
 </td> </tr> </table>
+
+<div align="center"> <img width="100%" src="https://media.giphy.com/media/3o7abz4x186sK36z96/giphy.gif" alt="Spider-Verse city swing banner" height="180" style="object-fit: cover; border-radius: 10px;" /> </div>
 
 ---
 
@@ -123,7 +125,7 @@ An agentic exam-integrity system designed for India.
 
 </td> </tr> </table>
 
-<div align="center"> <img width="420" src="https://media.giphy.com/media/BWD3CtcudWL28/giphy.gif" alt="Spider-Man action" /> </div>
+<div align="center"> <img width="460" src="https://media.giphy.com/media/BWD3CtcudWL28/giphy.gif" alt="Spider-Man action" /> </div>
 
 ---
 
@@ -146,6 +148,8 @@ An agentic exam-integrity system designed for India.
 
 ---
 
+<table> <tr> <td width="65%" valign="top">
+
 ## 🏆 DAILY BUGLE HEADLINES
 
 * 🥇 **1st Prize** — NIPMEDS Hackathon with **LumaPath AI**
@@ -163,6 +167,8 @@ An agentic exam-integrity system designed for India.
 > **Rajalakshmi Engineering College** — B.Tech in Artificial Intelligence & Machine Learning · 2024 – 2028
 >
 > Leadership: **PR Lead @ Phoenix REC** · **Event Lead @ Film Club** · **AI Lead @ IEEE CIS**
+
+</td> <td width="35%" align="center" valign="middle"> <img width="100%" src="https://media.giphy.com/media/10KIsXhwdoerHW/giphy.gif" alt="With great power comes great responsibility" /> <br/> <sub><i>"With great power comes great responsibility."</i></sub> </td> </tr> </table>
 
 ---
 
@@ -202,6 +208,6 @@ An agentic exam-integrity system designed for India.
 
 *Open to AI/ML, full-stack, and hackathon collaborations.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:e23636,45:b11313,75:0d47a1,100:090e1a&height=140&section=footer&reversal=true" alt="Spider-Man footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e23636,35:b11313,70:0d47a1,100:090e1a&height=140&section=footer&reversal=true" alt="Spider-Man footer" />
 
 </div>

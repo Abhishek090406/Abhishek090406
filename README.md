@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:090e1a,45:0d47a1,75:b11313,100:e23636&height=260&section=header&text=ABHISHEK%20S&fontSize=72&fontColor=ffffff&fontAlignY=36&stroke=090e1a&strokeWidth=2&desc=%F0%9F%95%B8%EF%B8%8F%20WITH%20GREAT%20AI%20COMES%20GREAT%20RESPONSIBILITY.%20%F0%9F%95%B8%EF%B8%8F&descAlignY=56&descSize=19&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S - Spider-Man theme" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:090e1a,40:0d47a1,75:b11313,100:e23636&height=260&section=header&text=ABHISHEK%20S&fontSize=74&fontColor=ffffff&fontAlignY=36&stroke=090e1a&strokeWidth=2&desc=%F0%9F%95%B8%EF%B8%8F%20SPIDEY%20BUILDS.%20SPIDEY%20SWINGS.%20SPIDEY%20SHIPS.%20%F0%9F%95%B8%EF%B8%8F&descAlignY=56&descSize=19&descColor=e3f2fd&animation=fadeIn" alt="Abhishek S - Spider-Man theme" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=25&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.ONLINE%3A+AI+%2F+ML+ENGINEER;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+Friendly+Neighborhood+Dev+from+Chennai" alt="Typing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=25&duration=2400&pause=800&color=E23636&background=090e1a00&center=true&vCenter=true&width=900&lines=%3E+SPIDER-SENSE.BOOT%3A+AI+%2F+ML+ENGINEER+ONLINE;%3E+AI+Intern+%40+Advantix+AGI+LLP;%3E+2x+SIH+Internal+Hackathon+Winner;%3E+Computer+Vision+%C2%B7+AI+Agents+%C2%B7+Full-Stack+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Abhishek090406&label=WEB%20VISITORS&color=e23636&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Abhishek090406?label=ALLIES&style=for-the-badge&color=0d47a1&logo=github&logoColor=ffffff" alt="Followers" /> <img src="https://img.shields.io/badge/Chennai-India-0d47a1?style=for-the-badge&logo=googlemaps&logoColor=e23636" alt="Chennai, India" /> <img src="https://img.shields.io/badge/2x-SIH_Internal_Winner-e23636?style=for-the-badge&logo=trophy&logoColor=white" alt="2x SIH Internal Winner" />
+<img src="https://komarev.com/ghpvc/?username=Abhishek090406&label=WEB%20WATCHERS&color=e23636&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Abhishek090406?label=ALLIES&style=for-the-badge&color=0d47a1&logo=github&logoColor=ffffff" alt="Followers" /> <img src="https://img.shields.io/badge/Chennai-India-0d47a1?style=for-the-badge&logo=googlemaps&logoColor=e23636" alt="Chennai, India" /> <img src="https://img.shields.io/badge/2x-SIH_Internal_Winner-e23636?style=for-the-badge&logo=trophy&logoColor=white" alt="2x SIH Internal Winner" />
 
 </div>
 
@@ -14,11 +14,11 @@
 
 <table> <tr> <td width="38%" align="center" valign="top">
 
-<img width="100%" src="https://media.tenor.com/m0g0i9gX3cUAAAAC/spider-man-miles-morales.gif" alt="Spider-Man" />
+<img width="100%" src="https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif" alt="Spider-Man swinging" />
 
 ### 🕷️ `SPIDER-SENSE: TINGLING`
 
-*The suit is red and blue.*<br/> *The stack is sharp and true.*<br/> *The build never swings late.*
+*The suit is red and blue.*<br/> *The code is sharp and true.*<br/> *The build never sleeps.*
 
 </td> <td width="62%" valign="top">
 
@@ -34,27 +34,28 @@ class Abhishek:
     roles        = ["PR Lead @ Phoenix REC", "Event Lead @ Film Club",
                     "AI Lead @ IEEE CIS"]
     speaks       = ["English", "Tamil", "Hindi", "Marathi", "Kannada", "Telugu"]
-    spider_sense = "Detects bugs, hackathons & real-world problems"
-    mission      = "Build useful AI that solves real problems"
+    weapons      = ["Python", "OpenCV", "React", "TypeScript",
+                    "Node.js", "Docker", "Arduino", "AI Agents"]
+    mission      = "With great AI comes great responsibility"
 ```
 
-> **AI & ML engineering student and AI Intern at Advantix AGI LLP**, building AI, full-stack, and IoT projects across hackathons — and enjoying leading teams and events just as much as shipping code.
+> **AI & ML engineering student and AI Intern at Advantix AGI LLP**, building AI, full-stack, and IoT systems across hackathons — and leading teams and events just as hard as shipping code.
 
-🕸️ **Currently:** Swinging through **AI & Agentic systems** as an intern at **Advantix AGI LLP** while leading PR, events, and AI initiatives across college clubs at REC.
+🕸️ **Currently:** Engineering **AI & Agentic systems** at **Advantix AGI LLP** while leading PR, events, and AI initiatives at Rajalakshmi Engineering College.
 
 </td> </tr> </table>
 
 ---
 
-## 🕸️ PETER'S LAB — Web of Builds
+## 🕸️ PETER'S LAB — Featured Web Builds
 
 <table> <tr> <td width="50%" valign="top">
 
-### 💧 AquaMetrix — Heavy-Metal Pollution Detector
+### 💧 AquaMetrix — IoT Metal Pollution Detector
 
 🏆 **SIH Internal Hackathon Winner**
 
-IoT sensors feeding Python ML models that predict contamination levels.
+IoT sensors feeding Python ML models that predict heavy-metal contamination levels.
 
 `IoT` `Python` `Machine Learning`
 
@@ -80,7 +81,7 @@ AI leaf checks, Arduino field sensors, offline sync, and voice reports in four l
 
 </td> <td width="50%" valign="top">
 
-### 🧠 [LumaPath AI](https://github.com/Abhishek090406/LumaPath) — Communication Screening Aid
+### 🧠 [LumaPath AI](https://github.com/Abhishek090406/LumaPath) — Communication Screening
 
 🥇 **1st Prize, NIPMEDS Hackathon**
 
@@ -122,13 +123,15 @@ An agentic exam-integrity system designed for India.
 
 </td> </tr> </table>
 
+<div align="center"> <img width="420" src="https://media.giphy.com/media/BWD3CtcudWL28/giphy.gif" alt="Spider-Man action" /> </div>
+
 ---
 
-## 🎒 THE WEB-SHOOTERS (Tech Stack)
+## 🎒 THE WEB-SHOOTERS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts,react,nodejs,mongodb,supabase,opencv,tensorflow,docker,kubernetes,azure,arduino,git,github&perline=9&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts,react,nodejs,mongodb,supabase,opencv,tensorflow,docker,kubernetes,azure,arduino,git,github&perline=9&theme=dark" alt="Tech arsenal" />
 
 <br/><br/>
 
@@ -143,23 +146,23 @@ An agentic exam-integrity system designed for India.
 
 ---
 
-## 🏆 DAILY BUGLE HEADLINES (Achievements)
+## 🏆 DAILY BUGLE HEADLINES
 
 * 🥇 **1st Prize** — NIPMEDS Hackathon with **LumaPath AI**
 * 🏆 **2x SIH Internal Hackathon Winner** — **AquaMetrix** & **CropXense**
 * 🏅 **National-level hackathon** — Saveetha Engineering College with **SkillHire AI**
 
-## 💼 FIELD MISSIONS (Experience)
+## 💼 FIELD MISSIONS
 
 * **AI Intern**, Advantix AGI LLP *(Dec 2026 – Present)*
 * **Full Stack Development Intern**, VertexMind *(Dec 2025)*: React, Node.js, MongoDB
 * **Intern**, Space Kidz India *(Aug 2025)*: Young Scientist India event and satellite kit project
 
-## 🎓 MIDTOWN TECH (Education)
+## 🎓 MIDTOWN TECH
 
 > **Rajalakshmi Engineering College** — B.Tech in Artificial Intelligence & Machine Learning · 2024 – 2028
 >
-> Campus Leadership: **PR Lead @ Phoenix REC** · **Event Lead @ Film Club** · **AI Lead @ IEEE CIS**
+> Leadership: **PR Lead @ Phoenix REC** · **Event Lead @ Film Club** · **AI Lead @ IEEE CIS**
 
 ---
 
@@ -193,11 +196,11 @@ An agentic exam-integrity system designed for India.
 
 <div align="center">
 
-<img width="300" src="https://media.tenor.com/Z9tX2rN9q0wAAAAC/spider-man-pointing.gif" alt="Spider-Man" />
+<img width="320" src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" alt="Spider-Man pointing" />
 
 ### 🕷️ ANYONE CAN WEAR THE MASK. I SHIP THE CODE. 🕷️
 
-*Always down to team up on AI/ML, full-stack, and hackathon builds.*
+*Open to AI/ML, full-stack, and hackathon collaborations.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:e23636,45:b11313,75:0d47a1,100:090e1a&height=140&section=footer&reversal=true" alt="Spider-Man footer" />
 

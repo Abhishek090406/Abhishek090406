@@ -183,25 +183,22 @@ An agentic exam-integrity system designed for India.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhishek090406&show_icons=true&hide_border=true&bg_color=090e1a&title_color=e23636&icon_color=0d47a1&text_color=e3f2fd&border_color=b11313&ring_color=e23636" alt="GitHub stats" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek090406&layout=compact&hide_border=true&bg_color=090e1a&title_color=e23636&text_color=e3f2fd&border_color=b11313" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=Abhishek090406&hide_border=true&background=090e1a&border=b11313&ring=e23636&fire=e23636&currStreakLabel=e23636&currStreakNum=ffffff&sideLabels=e3f2fd&sideNums=e3f2fd&dates=64b5f6" alt="GitHub streak" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishek090406&hide_border=true&bg_color=090e1a&color=e23636&line=0d47a1&point=ffffff&area=true&area_color=b11313&title_color=e23636" alt="Contribution activity graph" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Abhishek090406&show_icons=true&hide_border=true&bg_color=090e1a&title_color=e23636&icon_color=0d47a1&text_color=e3f2fd&ring_color=e23636" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Abhishek090406&layout=compact&hide_border=true&bg_color=090e1a&title_color=e23636&text_color=e3f2fd" alt="Top languages" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Abhishek090406&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
+<h3>🕷️ SWINGING THROUGH MY CONTRIBUTIONS</h3>
 
-<br/>
-
-### 🕷️ SWINGING THROUGH MY CONTRIBUTIONS
-
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" /> <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake.svg" /> </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Abhishek090406/Abhishek090406/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
